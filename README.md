@@ -1,4 +1,4 @@
-# HowlingDMM 1.0
+# HowlingDMM
 
 [![Download HowlingDMM for Windows x64 (ZIP)](https://img.shields.io/badge/Download_for_Windows_x64-1.0.0-14806E?style=for-the-badge)](https://github.com/Syndicate-Code-Red/HowlingDMM/releases/download/v1.0.0/HowlingDMM-1.0.0-windows-x64-portable.zip) [![Support on Boosty](https://img.shields.io/badge/Support-Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/alohadawn)
 
