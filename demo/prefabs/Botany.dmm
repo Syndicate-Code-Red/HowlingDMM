@@ -1,0 +1,82 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"a" = (
+/turf/bulkhead,
+/area/garden)
+"b" = (
+/turf/bulkhead,
+/area/relay)
+"c" = (
+/turf/deck,
+/area/garden)
+"d" = (
+/obj/relay/plant,
+/turf/deck,
+/area/garden)
+"e" = (
+/turf/deck,
+/area/relay)
+
+(1,1,1) = {"
+a
+a
+a
+a
+a
+b
+"}
+(2,1,1) = {"
+a
+c
+c
+c
+c
+b
+"}
+(3,1,1) = {"
+a
+c
+d
+c
+d
+b
+"}
+(4,1,1) = {"
+a
+c
+c
+c
+c
+e
+"}
+(5,1,1) = {"
+a
+c
+d
+c
+d
+b
+"}
+(6,1,1) = {"
+a
+c
+c
+c
+c
+b
+"}
+(7,1,1) = {"
+a
+c
+d
+c
+d
+b
+"}
+(8,1,1) = {"
+b
+b
+b
+b
+b
+b
+"}

@@ -1,0 +1,45 @@
+[package]
+name = "howling-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "HowlingDMM"
+path = "src/main.rs"
+
+[dependencies]
+howling-diff.workspace = true
+howling-validation.workspace = true
+eframe.workspace = true
+wgpu.workspace = true
+rfd.workspace = true
+howling-core.workspace = true
+howling-formats.workspace = true
+howling-environment.workspace = true
+howling-assets.workspace = true
+howling-renderer.workspace = true
+howling-editor.workspace = true
+howling-tools.workspace = true
+howling-persistence.workspace = true
+howling-localization.workspace = true
+howling-search.workspace = true
+howling-ui.workspace = true
+png.workspace = true
+tempfile={ workspace=true, optional=true }
+
+[dev-dependencies]
+windows-sys={workspace=true,features=["Win32_UI_WindowsAndMessaging","Win32_System_ProcessStatus","Win32_System_Threading"]}
+sha2.workspace=true
+zip.workspace=true
+pollster.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+
+[features]
+gui-test = ["dep:tempfile"]
+
+[build-dependencies]
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+png.workspace=true
+winresource.workspace=true

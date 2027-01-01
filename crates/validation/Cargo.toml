@@ -1,0 +1,9 @@
+[package]
+name = "howling-validation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+howling-core.workspace = true
+howling-environment.workspace = true

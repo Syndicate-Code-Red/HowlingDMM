@@ -1,0 +1,47 @@
+# Local workspace and builds
+target/
+/local/
+/dist/
+/HOWLINGDMM_GOAL.md
+/STATUS.md
+/.idea/
+/.vscode/
+/.vs/
+*.rs.bk
+*.swp
+*.tmp
+*.log
+*.err
+*.hdj
+*.exe
+*.pdb
+*.int
+*.dmb
+*.rsc
+.howling-backups/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.key
+
+# Only the public demo belongs in this repository
+*.dme
+*.dm
+*.dmi
+*.dmm
+*.tgm
+!demo/Relay.dme
+!demo/relay.dm
+!demo/relay.dmi
+!demo/Relay.dmm
+!demo/prefabs/Botany.dmm
+!demo/prefabs/Bridge.dmm
+!demo/prefabs/Consoles.dmm
+!demo/prefabs/Storage.dmm

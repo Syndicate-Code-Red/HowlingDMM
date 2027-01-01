@@ -1,0 +1,12 @@
+[package]
+name = "howling-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+howling-tools.workspace = true
+howling-core.workspace = true
+howling-editor.workspace = true
+howling-localization.workspace = true
+egui.workspace = true

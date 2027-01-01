@@ -1,0 +1,10 @@
+[package]
+name = "howling-formats"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+howling-core.workspace = true
+thiserror.workspace = true
+png.workspace = true

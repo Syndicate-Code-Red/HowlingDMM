@@ -1,0 +1,12 @@
+[package]
+name = "howling-renderer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+png.workspace = true
+howling-core.workspace = true
+howling-assets.workspace = true
+wgpu.workspace = true
+bytemuck.workspace = true

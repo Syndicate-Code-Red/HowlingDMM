@@ -1,0 +1,9 @@
+[package]
+name = "howling-environment"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+howling-core.workspace = true
+sha2.workspace = true
